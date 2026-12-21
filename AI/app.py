@@ -6,6 +6,10 @@ import cv2
 import numpy as np
 from ultralytics import YOLO
 import requests  # requests 모듈 추가
+import os
+
+# 결과를 돌려보낼 백엔드 주소
+BACKEND_URL = os.environ.get('BACKEND_URL', 'https://localhost:8080')
 
 app = FastAPI()
 
@@ -62,8 +66,7 @@ async def upload(file: UploadFile = File(...)):
     }
 
     # 결과값을 외부 서버로 전송 (SSL 인증서 검증 비활성화)
-    #response = requests.post('https://220.69.241.62:8080/result', json=result_data, verify=False)
-    response = requests.post('https://192.168.0.115:3005/result', json=result_data, verify=False)
+    response = requests.post(f'{BACKEND_URL}/result', json=result_data, verify=False)
 
     # 서버 응답 확인
     if response.status_code == 200:

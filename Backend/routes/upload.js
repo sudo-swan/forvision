@@ -5,6 +5,8 @@ const fs = require('fs'); // 파일 시스템 모듈 불러오기
 const axios = require('axios'); // HTTP 요청을 위한 Axios 모듈 불러오기
 const FormData = require('form-data'); // FormData 모듈 불러오기 (파일 업로드를 위해 사용)
 
+const AI_SERVER_URL = process.env.AI_SERVER_URL || 'http://localhost:8082'; // AI 서버 주소
+
 const router = express.Router(); // Express의 Router 객체 생성
 
 // 업로드 디렉토리 생성
@@ -36,7 +38,7 @@ router.post('/', upload.single('file'), async (req, res) => {
 
   try {
     // FastAPI 서버로 파일 전송
-    await axios.post('http://220.69.241.62:8082/upload', form, {
+    await axios.post(`${AI_SERVER_URL}/upload`, form, {
       headers: form.getHeaders()
     });
     

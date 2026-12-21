@@ -16,3 +16,12 @@ ultralytics/
 # 파일 ignore
 AI/main.py
 AI/tes.py
+
+# 비밀번호, 인증서, 업로드 파일
+.env
+*.key
+*.crt
+*.csr
+Backend/uploads/
+node_modules/
+.DS_Store
