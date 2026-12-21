@@ -1,0 +1,46 @@
+
+.FT_Container {
+
+    background-color:#D3D4E8 ;
+    width: 100%;
+    height: 75px;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.FT_Contents {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-left: 5px;
+}
+
+.home_btn {
+
+    width: 35px;
+}
+
+.history_btn {
+
+    width: 35px;
+}
+
+.option_btn {
+
+    width: 35px;
+}
+
+.my_btn {
+
+    width: 35px;
+}
+
+.logout_btn {
+
+    width: 35px;
+}

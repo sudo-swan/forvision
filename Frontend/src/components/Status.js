@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import '../assets/CSS/style.css';
+import '../assets/Status.css';
 
 const Status = ({ spoilage }) => {
     const [statusClass, setStatusClass] = useState('StatusGreen');
