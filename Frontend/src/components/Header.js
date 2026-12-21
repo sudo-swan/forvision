@@ -22,7 +22,7 @@ const Header = () => {
         <div>
             <div className='HD_Container'>
                 <div className='HD_Contents'>
-                    <img className='Logo' src='/Logo.png' onClick={ToHome} />
+                    <img className='Logo' src='/logo.png' onClick={ToHome} />
                     <img className='bell_icon' src='/Icon/bell.png'/>
                     {
                         modal === true ? <Modal /> : null

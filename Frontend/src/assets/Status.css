@@ -2,7 +2,7 @@
 .StatusYellow,
 .StatusGreen {
 
-    position: absolute;
+    position: fixed;
     bottom: 12%;
     left: 12.8%;
     width: 75vw;
@@ -19,7 +19,6 @@
 
 .StatusYellow {
 
-    position: fixed;
     background-color: rgb(255, 238, 0);
     box-shadow: 0 8px 12px rgba(255, 238, 0, 0.582);
 }

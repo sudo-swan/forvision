@@ -16,7 +16,7 @@ const Option = () => {
             <div className="option_Container">
                 <div className="option_contents">
                     <hr />
-                    <img src="/Icon/Arrow.png" className="Arrow_icon" onClick={goback} />
+                    <img src="/Icon/arrow.png" className="Arrow_icon" onClick={goback} />
                 </div>
             </div>
             <Footer />

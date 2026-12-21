@@ -12,7 +12,7 @@ const Result = () => {
 
     // 상태 변수 정의
     const [foodName, setFoodName] = useState([]);
-    const [spoilage, setSpoilage] = useState([]);
+    const [spoilage, setSpoilage] = useState(null); // null: 아직 결과를 받지 못함
     const [ntrName, setntrName] = useState({});
 
     useEffect(() => {
@@ -70,7 +70,7 @@ const Result = () => {
                             {foodName.join(', ')}
                         </div>
                         <div className='Spoilage'>
-                            {spoilage.join(', ')}
+                            {(spoilage || []).join(', ')}
                         </div>
                         <div className='ntr'>
                             {Object.keys(ntrName).map((food, index) => (
